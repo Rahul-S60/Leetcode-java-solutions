@@ -1,0 +1,16 @@
+num=int(input())
+summ=0
+fin=num
+while num>0:
+    x=num%10
+    summ=summ+x
+    num=num//10
+if fin%summ==0:
+    print('Harshad Number')
+else :
+    print('NOT AN Harshad Number')
+
+
+Harshad Number 18 , 21, 1729 , 12 , 10 , 1
+
+not Harshad Number  19 , 23
