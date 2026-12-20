@@ -1,1 +1,1 @@
-1134 done
+1134 done https://leetcode.com/problems/armstrong-number/
