@@ -1,0 +1,12 @@
+num=int(input())
+result=0
+fin=num
+while num>0:
+    digit=num%10
+    result=result+digit
+    num=num//10
+if result%9==0:
+    print(f"{fin} is divisible by 9")
+else:
+    print(f"{fin} is not divisible by 9")
+
