@@ -1,0 +1,14 @@
+class Solution:
+    def addFractions(self, frac1: str, frac2: str) -> str:
+        n1,d1=map(int,frac1.split('/'))
+        n2,d2=map(int,frac2.split('/'))
+        n3=n1*d2+n2*d1
+        d3=d1*d2
+        a,b=n3,d3
+        while b!=0:
+            a,b=b,a%b
+            gcd=a
+        n3=n3//gcd
+        d3=d3//gcd
+        return  f"{n3}/{d3}"
+
