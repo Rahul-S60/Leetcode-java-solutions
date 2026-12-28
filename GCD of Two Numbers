@@ -1,0 +1,25 @@
+Brute force
+num1=int(input())
+num2=int(input())
+num=min(num1,num2)
+gcd=0
+for n in range(1,num+1):
+    if num1%n==0 and num2%n==0:
+        gcd=n
+print(gcd)
+
+
+
+EUCLIEDEAN 
+
+num1=int(input())
+num2=int(input())
+a,b=num1,num2
+while b!=0:
+    a,b=b,a%b
+print(a)
+
+
+
+
+
